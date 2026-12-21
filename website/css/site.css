@@ -205,9 +205,9 @@ main {
   margin: 8px auto 0;
 }
 
-.network svg {
+.network img {
   display: block;
-  width: min(640px, 100%);
+  width: 100%;
   height: auto;
   margin: 0 auto;
 }
@@ -406,6 +406,54 @@ footer p {
   color: var(--ivory);
   font-size: 14px;
   line-height: 1.4;
+}
+
+.home-page .page-background__shade {
+  background: linear-gradient(rgba(7, 6, 12, 0.67), rgba(7, 6, 12, 0.79));
+}
+
+.home-page .hero,
+.home-page .network {
+  padding: 16px 18px 18px;
+  background: rgba(32, 18, 30, 0.52);
+  border: 1px solid rgba(255, 154, 181, 0.25);
+  border-radius: 18px;
+}
+
+.home-page .hero {
+  margin-top: 12px;
+}
+
+.home-page .network {
+  padding: 16px 18px 6px;
+}
+
+@media (min-width: 801px) {
+  .home-page .hero > .logo {
+    align-self: flex-start;
+  }
+
+  main:not(.story-page) > .hero {
+    position: relative;
+  }
+
+  main:not(.story-page) > .hero > .site-nav {
+    position: absolute;
+    top: 16px;
+    right: 18px;
+    margin-left: 0;
+  }
+
+  main:not(.story-page) > .hero > .hero-copy {
+    flex: 1;
+    min-width: 0;
+  }
+}
+
+@media (min-width: 801px) and (max-width: 880px) {
+  .home-page .hero > .logo {
+    width: 260px;
+  }
 }
 
 @media (max-width: 800px) {

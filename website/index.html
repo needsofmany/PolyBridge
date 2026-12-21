@@ -6,7 +6,7 @@
   <title>PolyBridge</title>
   <link rel="stylesheet" href="css/site.css">
 </head>
-<body>
+<body class="home-page">
   <div class="page-background" aria-hidden="true">
     <div class="page-background__photo"></div>
     <div class="page-background__shade"></div>
@@ -60,91 +60,17 @@
       <div class="hero-copy">
         <h1>PolyBridge</h1>
         <p class="tagline">Connections, in your own terms.</p>
-        <p>PolyBridge is a new project for folks in poly relationships, offering easy-to-use graphical tools to describe and manage those relationships. You can build a picture of your relationship network and choose what information to share, with no technical background needed.</p>
+        <p>PolyBridge gives people in polyamorous relationships the tools to represent their own world, in their own terms.</p>
+        <p>Through intuitive graphical tools, you can explore your relationships, feelings, expectations, boundaries and connections to the people in your life. Construct your personal map privately, at your own pace, and decide what you wish to share and with whom.</p>
+        <p>Whether exploring your own experiences or bringing together different perspectives within a polycule, PolyBridge provides a visual foundation for understanding yourself and communicating with others.</p>
       </div>
     </header>
 
+    <h2>What does your world look like?</h2>
+    <p>Every relationship network is different. This example illustrates how personal connections, intimacy, living arrangements, emotional experiences and outside support can coexist within a single polymap.</p>
+
     <figure class="network">
-      <svg viewBox="0 0 640 300" role="img" aria-labelledby="network-title network-desc">
-        <title id="network-title">Relationship network</title>
-        <desc id="network-desc">Joanne dates Bob. Bob and Alice are nesting partners. Sam dates Alice. Sam dates Diana. Veronica connects to Bob and to Alice, labeled unicorn. Diana dates Veronica.</desc>
-        <defs>
-          <linearGradient id="line-joanne-bob" x1="132" y1="52" x2="132" y2="108" gradientUnits="userSpaceOnUse">
-            <stop stop-color="#ff5fa2"/>
-            <stop offset="1" stop-color="#2f7bff"/>
-          </linearGradient>
-          <linearGradient id="line-bob-alice" x1="176" y1="132" x2="340" y2="132" gradientUnits="userSpaceOnUse">
-            <stop stop-color="#2f7bff"/>
-            <stop offset="1" stop-color="#a44bff"/>
-          </linearGradient>
-          <linearGradient id="line-sam-alice" x1="576" y1="52" x2="444" y2="108" gradientUnits="userSpaceOnUse">
-            <stop stop-color="#ff9a2c"/>
-            <stop offset="1" stop-color="#a44bff"/>
-          </linearGradient>
-          <linearGradient id="line-sam-diana" x1="576" y1="52" x2="574" y2="242" gradientUnits="userSpaceOnUse">
-            <stop stop-color="#ff9a2c"/>
-            <stop offset="1" stop-color="#2fbf6a"/>
-          </linearGradient>
-          <linearGradient id="line-bob-veronica" x1="132" y1="156" x2="210" y2="242" gradientUnits="userSpaceOnUse">
-            <stop stop-color="#2f7bff"/>
-            <stop offset="1" stop-color="#f2d230"/>
-          </linearGradient>
-          <linearGradient id="line-alice-veronica" x1="392" y1="156" x2="300" y2="242" gradientUnits="userSpaceOnUse">
-            <stop stop-color="#a44bff"/>
-            <stop offset="1" stop-color="#f2d230"/>
-          </linearGradient>
-          <linearGradient id="line-diana-veronica" x1="332" y1="264" x2="520" y2="264" gradientUnits="userSpaceOnUse">
-            <stop stop-color="#f2d230"/>
-            <stop offset="1" stop-color="#2fbf6a"/>
-          </linearGradient>
-        </defs>
-
-        <g fill="none" stroke-width="3" stroke-linecap="round">
-          <line x1="132" y1="52" x2="132" y2="108" stroke="url(#line-joanne-bob)"/>
-          <line x1="176" y1="132" x2="340" y2="132" stroke="url(#line-bob-alice)"/>
-          <line x1="548" y1="48" x2="444" y2="108" stroke="url(#line-sam-alice)"/>
-          <line x1="576" y1="52" x2="574" y2="242" stroke="url(#line-sam-diana)"/>
-          <line x1="132" y1="156" x2="210" y2="242" stroke="url(#line-bob-veronica)"/>
-          <line x1="392" y1="156" x2="300" y2="242" stroke="url(#line-alice-veronica)"/>
-          <line x1="332" y1="264" x2="520" y2="264" stroke="url(#line-diana-veronica)"/>
-        </g>
-
-        <g class="edge-label" fill="#f6efe2" font-size="15">
-          <text x="146" y="84">dates</text>
-          <text x="258" y="118" text-anchor="middle">nesting partners</text>
-          <text x="508" y="68" text-anchor="middle">dates</text>
-          <text x="558" y="158" text-anchor="end">dates</text>
-          <text x="254" y="232" text-anchor="middle">unicorn</text>
-          <text x="426" y="250" text-anchor="middle">dates</text>
-        </g>
-
-        <g class="person" font-size="20" font-weight="700">
-          <g fill="#ff5fa2">
-            <rect x="70" y="4" width="124" height="48" rx="24"/>
-            <text x="132" y="29" fill="#2b1020">Joanne</text>
-          </g>
-          <g fill="#2f7bff">
-            <rect x="88" y="108" width="88" height="48" rx="24"/>
-            <text x="132" y="133" fill="#f6efe2">Bob</text>
-          </g>
-          <g fill="#a44bff">
-            <rect x="340" y="108" width="104" height="48" rx="24"/>
-            <text x="392" y="133" fill="#f6efe2">Alice</text>
-          </g>
-          <g fill="#ff9a2c">
-            <rect x="532" y="4" width="88" height="48" rx="24"/>
-            <text x="576" y="29" fill="#2a1604">Sam</text>
-          </g>
-          <g fill="#f2d230">
-            <rect x="176" y="242" width="156" height="48" rx="24"/>
-            <text x="254" y="267" fill="#241c06">Veronica</text>
-          </g>
-          <g fill="#2fbf6a">
-            <rect x="520" y="242" width="108" height="48" rx="24"/>
-            <text x="574" y="267" fill="#062012">Diana</text>
-          </g>
-        </g>
-      </svg>
+      <img src="images/poly-relationship-map-complex-detail.svg" alt="Example polymap showing a kitchen-table polycule, nested partners, a shared home, a unicorn, dating, intimacy, kink, friendship, jealousy and a therapist.">
       <figcaption>A typical relationship network PolyBridge can model.</figcaption>
     </figure>
 
