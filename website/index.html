@@ -6,14 +6,20 @@
   <title>PolyBridge</title>
   <link rel="stylesheet" href="css/site.css">
 </head>
-<body>
+<body class="home-page">
   <div class="page-background" aria-hidden="true">
     <div class="page-background__photo"></div>
     <div class="page-background__shade"></div>
   </div>
-  <main>
-    <header class="hero">
-      <img class="logo" src="images/polybridge-logo.jpeg" alt="PolyBridge">
+  <header class="site-toolbar">
+    <div class="site-toolbar__inner">
+      <a class="site-brand" href="index.html">
+        <img src="images/polybridge-logo.jpeg" alt="">
+        <span class="site-brand__copy">
+          <strong>PolyBridge</strong>
+          <span>Needs of the Many</span>
+        </span>
+      </a>
       <nav class="site-nav" aria-label="Primary">
         <a href="index.html" aria-current="page">
           <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true">
@@ -57,127 +63,253 @@
           </ul>
         </div>
       </nav>
+    </div>
+  </header>
+  <main>
+    <header class="hero">
+      <img class="logo" src="images/polybridge-logo.jpeg" alt="PolyBridge">
       <div class="hero-copy">
         <h1>PolyBridge</h1>
         <p class="tagline">Connections, in your own terms.</p>
-        <p>PolyBridge is a new project for folks in poly relationships, offering easy-to-use graphical tools to describe and manage those relationships. You can build a picture of your relationship network and choose what information to share, with no technical background needed.</p>
+        <p>PolyBridge gives people in polyamorous relationships the tools to represent their own world, in their own terms.</p>
+        <p>Whether you are single, exploring polyamory, in an established relationship or part of a polycule, your world is yours to define. PolyBridge gives you a space to explore what you want from your relationships, understand your boundaries and represent the connections that matter to you.</p>
+        <p>Through intuitive graphical tools, you can explore your relationships, feelings, expectations, boundaries and connections to the people in your life. Construct your personal map privately, at your own pace, and decide what you wish to share and with whom.</p>
+        <p>Whether exploring your own experiences or bringing together different perspectives within a polycule, PolyBridge provides a visual foundation for understanding yourself and communicating with others.</p>
       </div>
     </header>
 
+    <h2>What does your world look like?</h2>
+    <p>Every relationship network is different. This example illustrates how personal connections, intimacy, living arrangements, emotional experiences and outside support can coexist within a single polymap.</p>
+
     <figure class="network">
-      <svg viewBox="0 0 640 300" role="img" aria-labelledby="network-title network-desc">
-        <title id="network-title">Relationship network</title>
-        <desc id="network-desc">Joanne dates Bob. Bob and Alice are nesting partners. Sam dates Alice. Sam dates Diana. Veronica connects to Bob and to Alice, labeled unicorn. Diana dates Veronica.</desc>
-        <defs>
-          <linearGradient id="line-joanne-bob" x1="132" y1="52" x2="132" y2="108" gradientUnits="userSpaceOnUse">
-            <stop stop-color="#ff5fa2"/>
-            <stop offset="1" stop-color="#2f7bff"/>
-          </linearGradient>
-          <linearGradient id="line-bob-alice" x1="176" y1="132" x2="340" y2="132" gradientUnits="userSpaceOnUse">
-            <stop stop-color="#2f7bff"/>
-            <stop offset="1" stop-color="#a44bff"/>
-          </linearGradient>
-          <linearGradient id="line-sam-alice" x1="576" y1="52" x2="444" y2="108" gradientUnits="userSpaceOnUse">
-            <stop stop-color="#ff9a2c"/>
-            <stop offset="1" stop-color="#a44bff"/>
-          </linearGradient>
-          <linearGradient id="line-sam-diana" x1="576" y1="52" x2="574" y2="242" gradientUnits="userSpaceOnUse">
-            <stop stop-color="#ff9a2c"/>
-            <stop offset="1" stop-color="#2fbf6a"/>
-          </linearGradient>
-          <linearGradient id="line-bob-veronica" x1="132" y1="156" x2="210" y2="242" gradientUnits="userSpaceOnUse">
-            <stop stop-color="#2f7bff"/>
-            <stop offset="1" stop-color="#f2d230"/>
-          </linearGradient>
-          <linearGradient id="line-alice-veronica" x1="392" y1="156" x2="300" y2="242" gradientUnits="userSpaceOnUse">
-            <stop stop-color="#a44bff"/>
-            <stop offset="1" stop-color="#f2d230"/>
-          </linearGradient>
-          <linearGradient id="line-diana-veronica" x1="332" y1="264" x2="520" y2="264" gradientUnits="userSpaceOnUse">
-            <stop stop-color="#f2d230"/>
-            <stop offset="1" stop-color="#2fbf6a"/>
-          </linearGradient>
-        </defs>
-
-        <g fill="none" stroke-width="3" stroke-linecap="round">
-          <line x1="132" y1="52" x2="132" y2="108" stroke="url(#line-joanne-bob)"/>
-          <line x1="176" y1="132" x2="340" y2="132" stroke="url(#line-bob-alice)"/>
-          <line x1="548" y1="48" x2="444" y2="108" stroke="url(#line-sam-alice)"/>
-          <line x1="576" y1="52" x2="574" y2="242" stroke="url(#line-sam-diana)"/>
-          <line x1="132" y1="156" x2="210" y2="242" stroke="url(#line-bob-veronica)"/>
-          <line x1="392" y1="156" x2="300" y2="242" stroke="url(#line-alice-veronica)"/>
-          <line x1="332" y1="264" x2="520" y2="264" stroke="url(#line-diana-veronica)"/>
-        </g>
-
-        <g class="edge-label" fill="#f6efe2" font-size="15">
-          <text x="146" y="84">dates</text>
-          <text x="258" y="118" text-anchor="middle">nesting partners</text>
-          <text x="508" y="68" text-anchor="middle">dates</text>
-          <text x="558" y="158" text-anchor="end">dates</text>
-          <text x="254" y="232" text-anchor="middle">unicorn</text>
-          <text x="426" y="250" text-anchor="middle">dates</text>
-        </g>
-
-        <g class="person" font-size="20" font-weight="700">
-          <g fill="#ff5fa2">
-            <rect x="70" y="4" width="124" height="48" rx="24"/>
-            <text x="132" y="29" fill="#2b1020">Joanne</text>
-          </g>
-          <g fill="#2f7bff">
-            <rect x="88" y="108" width="88" height="48" rx="24"/>
-            <text x="132" y="133" fill="#f6efe2">Bob</text>
-          </g>
-          <g fill="#a44bff">
-            <rect x="340" y="108" width="104" height="48" rx="24"/>
-            <text x="392" y="133" fill="#f6efe2">Alice</text>
-          </g>
-          <g fill="#ff9a2c">
-            <rect x="532" y="4" width="88" height="48" rx="24"/>
-            <text x="576" y="29" fill="#2a1604">Sam</text>
-          </g>
-          <g fill="#f2d230">
-            <rect x="176" y="242" width="156" height="48" rx="24"/>
-            <text x="254" y="267" fill="#241c06">Veronica</text>
-          </g>
-          <g fill="#2fbf6a">
-            <rect x="520" y="242" width="108" height="48" rx="24"/>
-            <text x="574" y="267" fill="#062012">Diana</text>
-          </g>
-        </g>
-      </svg>
+      <img src="images/poly-relationship-map-complex-detail.svg" alt="Example polymap showing a kitchen-table polycule, nested partners, a shared home, a unicorn, dating, intimacy, kink, friendship, jealousy and a therapist.">
       <figcaption>A typical relationship network PolyBridge can model.</figcaption>
     </figure>
 
     <p>You decide how to describe your relationships and what your network looks like, with the freedom to reflect the connections in your life as they grow and change.</p>
 
+    <section class="topics" aria-labelledby="explore-topics">
+      <h2 id="explore-topics">Explore PolyBridge</h2>
+      <p>A polymap represents how an individual understands and experiences their world. It serves as a personal whiteboard for expressing complex relationships, circumstances and emotions.</p>
+      <p>A polymap has three principal uses: self-understanding, communication, and collective understanding and negotiation. A polymap has value even if its creator never shares it.</p>
+      <div class="topic-actions" aria-label="Topic controls">
+        <button type="button" id="topics-expand">Expand all</button>
+        <button type="button" id="topics-collapse">Collapse all</button>
+        <button type="button" id="topics-print">Print all</button>
+      </div>
+      <div class="topic-list">
+        <details class="topic">
+          <summary>
+            <svg class="topic-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 18V5a3 3 0 0 0-5.8-1A4 4 0 0 0 4 10a4 4 0 0 0 1 7 3.5 3.5 0 0 0 7 1Z"/><path d="M12 18V5a3 3 0 0 1 5.8-1A4 4 0 0 1 20 10a4 4 0 0 1-1 7 3.5 3.5 0 0 1-7 1Z"/><path d="M7 9c0 2 1 3 3 3m7-3c0 2-1 3-3 3"/></svg>
+            <span>Understanding your own world</span>
+            <svg class="topic-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg>
+          </summary>
+          <div class="topic-content">
+            <p>Exploring feelings, emotional triggers, expectations and boundaries.</p>
+            <p>Someone constructing their map might begin to recognize emotional connections and recurring experiences that were difficult to articulate before:</p>
+            <ul>
+            <li>Unexpected jealousy or envy.</li>
+            <li>Feelings of exclusion.</li>
+            <li>Unanticipated emotional triggers.</li>
+            <li>Unspoken expectations.</li>
+            <li>Changing boundaries.</li>
+            <li>Sources of reassurance, security or compersion.</li>
+            </ul>
+          </div>
+        </details>
+        <details class="topic">
+          <summary>
+            <svg class="topic-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 11a2 2 0 0 0-2-2h-3v6H9v2a2 2 0 0 0 2 2h6l4 3Z"/><path d="M3 5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H7l-4 3Z"/></svg>
+            <span>Sharing your world with others</span>
+            <svg class="topic-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg>
+          </summary>
+          <div class="topic-content">
+            <p>Constructing individual maps privately and choosing to explore those perspectives together.</p>
+            <p>Each person has the opportunity to construct their map privately, at their own pace, without the immediate reactions, interruptions or emotional pressures of the other people involved.</p>
+            <p>Then, if they choose, the members of a polycule could bring their individual maps together and explore:</p>
+            <ul>
+            <li>Where their perceptions align.</li>
+            <li>Where their expectations differ.</li>
+            <li>Where emotional tensions exist.</li>
+            <li>Where boundaries are understood differently.</li>
+            <li>Where someone feels excluded or constrained.</li>
+            <li>Where relationships are flourishing.</li>
+            </ul>
+          </div>
+        </details>
+        <details class="topic">
+          <summary>
+            <svg class="topic-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="9" y="2" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="16" y="16" width="6" height="6" rx="1"/><path d="M12 8v4m-7 4v-4h14v4"/></svg>
+            <span>Relationship philosophies and structures</span>
+            <svg class="topic-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg>
+          </summary>
+          <div class="topic-content">
+            <p>PolyBridge is designed to represent diverse forms of consensual nonmonogamy, including:</p>
+            <ul>
+            <li>Relationship anarchy.</li>
+            <li>Kitchen-table polyamory.</li>
+            <li>Parallel polyamory.</li>
+            <li>Hierarchical and nonhierarchical polycules.</li>
+            <li>Nesting partnerships.</li>
+            <li>Unicorn relationships.</li>
+            <li>Hierarchical subsets within otherwise nonhierarchical polycules.</li>
+            <li>Multiple intersecting polycules.</li>
+            </ul>
+            <p>You can describe these structures without imposing a single relationship philosophy or hierarchy on the entire map.</p>
+          </div>
+        </details>
+        <details class="topic">
+          <summary>
+            <svg class="topic-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/></svg>
+            <span>Relationships and intimacy</span>
+            <svg class="topic-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg>
+          </summary>
+          <div class="topic-content">
+            <p>PolyBridge is designed to support multiple independently labeled relationships between individuals.</p>
+            <p>Examples include:</p>
+            <ul>
+            <li>Friendship.</li>
+            <li>Romantic or amorous relationships.</li>
+            <li>Nesting partners.</li>
+            <li>Dating.</li>
+            <li>Has sex.</li>
+            <li>Has sex only.</li>
+            <li>Does kink.</li>
+            <li>Does kink only.</li>
+            <li>D/s dynamics.</li>
+            <li>Specific kink interests and activities.</li>
+            </ul>
+            <p>The individual determines how these relationships are described. Relationship descriptions may differ depending on whose map is being viewed.</p>
+          </div>
+        </details>
+        <details class="topic">
+          <summary>
+            <svg class="topic-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/><path d="M3 12h4l2-4 4 8 2-4h6"/></svg>
+            <span>Emotional experiences</span>
+            <svg class="topic-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg>
+          </summary>
+          <div class="topic-content">
+            <p>Your polymap can express subjective, directional feelings and experiences:</p>
+            <ul>
+            <li>Love.</li>
+            <li>Lust.</li>
+            <li>Jealousy.</li>
+            <li>Envy.</li>
+            <li>Compersion.</li>
+            <li>Trust.</li>
+            <li>Insecurity.</li>
+            <li>Security.</li>
+            <li>Affection.</li>
+            <li>Dependency.</li>
+            <li>Emotional triggers.</li>
+            <li>Personal expectations and boundaries.</li>
+            </ul>
+            <p>Two people can experience the same relationship very differently.</p>
+          </div>
+        </details>
+        <details class="topic">
+          <summary>
+            <svg class="topic-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18 15 15 0 0 1 0-18Z"/></svg>
+            <span>Your broader world</span>
+            <svg class="topic-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg>
+          </summary>
+          <div class="topic-content">
+            <p>A polymap can extend beyond intimate relationships:</p>
+            <ul>
+            <li>Personal friends.</li>
+            <li>Family.</li>
+            <li>Healthcare providers.</li>
+            <li>Therapists.</li>
+            <li>Peer support.</li>
+            <li>Community organizations.</li>
+            <li>Work and professional relationships.</li>
+            <li>Places, including shared homes and meeting locations.</li>
+            </ul>
+            <p>Members may occupy multiple overlapping contexts.</p>
+          </div>
+        </details>
+        <details class="topic">
+          <summary>
+            <svg class="topic-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></svg>
+            <span>Privacy and visibility</span>
+            <svg class="topic-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg>
+          </summary>
+          <div class="topic-content">
+            <p>PolyBridge is designed to give you independent control over the visibility of:</p>
+            <ul>
+            <li>Members.</li>
+            <li>Anchors.</li>
+            <li>Membership associations.</li>
+            <li>Relationships.</li>
+            <li>Individual relationship descriptions and attributes.</li>
+            <li>Emotional experiences.</li>
+            <li>Intimate and kink-related information.</li>
+            </ul>
+            <p>Examples:</p>
+            <ul>
+            <li>A partner may know another relationship exists without knowing the other person's identity.</li>
+            <li>Someone may share feelings of jealousy while keeping other feelings private.</li>
+            <li>Someone may disclose particular kink interests only to the partner with whom they engage in those activities.</li>
+            <li>Partners may mutually prefer not to receive details about each other's other relationships.</li>
+            </ul>
+            <p>Both what a person chooses to disclose and what another person chooses to receive matter.</p>
+            <p>Relationships default to inherited visibility. Advanced configuration remains optional.</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
     <section class="goals" aria-labelledby="our-goals">
       <h2 id="our-goals">Our goals</h2>
 
       <article class="goal goal-pink">
-        <h3>Represent relationships as people live them</h3>
-        <p>We’re building PolyBridge to support relationship networks of different shapes and sizes. Anyone should be able to describe their relationships in their own terms, free from prescribed hierarchies or academic models.</p>
-      </article>
-
-      <article class="goal goal-blue">
-        <h3>Give people control over their information</h3>
-        <p>You should control how your information is organized, how it’s presented, and who you share it with. Above all, you should retain ownership of your data.</p>
+        <svg class="goal-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="9" y="2" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="16" y="16" width="6" height="6" rx="1"/><path d="M12 8v4m-7 4v-4h14v4"/></svg>
+        <div class="goal-copy">
+          <h3>Freedom of representation</h3>
+          <p>People should be free to represent their relationships, experiences and circumstances in their own terms, without prescribed structures or hierarchies.</p>
+        </div>
       </article>
 
       <article class="goal goal-purple">
-        <h3>Respect individual identities</h3>
-        <p>PolyBridge makes room for the names, pronouns, relationship descriptions, and identities people use for themselves. Each person should retain control over their own unique identity when participating in a shared relationship space.</p>
+        <svg class="goal-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 18V5a3 3 0 0 0-5.8-1A4 4 0 0 0 4 10a4 4 0 0 0 1 7 3.5 3.5 0 0 0 7 1Z"/><path d="M12 18V5a3 3 0 0 1 5.8-1A4 4 0 0 1 20 10a4 4 0 0 1-1 7 3.5 3.5 0 0 1-7 1Z"/><path d="M7 9c0 2 1 3 3 3m7-3c0 2-1 3-3 3"/></svg>
+        <div class="goal-copy">
+          <h3>Greater self-understanding</h3>
+          <p>Give people a private space to explore their feelings, expectations, boundaries and relationships at their own pace.</p>
+        </div>
+      </article>
+
+      <article class="goal goal-cyan">
+        <svg class="goal-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 11a2 2 0 0 0-2-2h-3v6H9v2a2 2 0 0 0 2 2h6l4 3Z"/><path d="M3 5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H7l-4 3Z"/></svg>
+        <div class="goal-copy">
+          <h3>Meaningful communication</h3>
+          <p>Provide a visual foundation for people to share their perspectives, explore differences and develop a greater understanding of one another.</p>
+        </div>
+      </article>
+
+      <article class="goal goal-blue">
+        <svg class="goal-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></svg>
+        <div class="goal-copy">
+          <h3>Privacy, agency and data ownership</h3>
+          <p>Each person determines what they record, what they share, with whom they share it and what information they wish to receive.</p>
+        </div>
       </article>
 
       <article class="goal goal-green">
-        <h3>Support plurals</h3>
-        <p>We’re planning for plurals and their relationships from the beginning, with thoughtful choices about how identities are represented and how information is shared.</p>
+        <svg class="goal-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2m20 0v-2a4 4 0 0 0-3-3.9"/><circle cx="9" cy="7" r="4"/><path d="M16 3.1a4 4 0 0 1 0 7.8"/></svg>
+        <div class="goal-copy">
+          <h3>Respect for identity and diversity</h3>
+          <p>Welcome people across different identities, relationship philosophies and lived experiences, including plurals.</p>
+        </div>
       </article>
 
       <article class="goal goal-yellow">
-        <h3>Make it part of your daily routine</h3>
-        <p>We’re planning tools for the everyday details of poly relationships, giving each partner ways to share who they’re currently dating, coordinate whose night it is to spend time together or take care of something, and describe kink interests or activities they choose to share.</p>
+        <svg class="goal-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m8 6-6 6 6 6m8-12 6 6-6 6"/></svg>
+        <div class="goal-copy">
+          <h3>Open-source, community-informed development</h3>
+          <p>Develop PolyBridge openly, with the participation and feedback of the communities we intend to serve.</p>
+        </div>
       </article>
-      <p class="goals-coda">These features are part of our design goals, with each person controlling what they record and share.</p>
+
     </section>
   </main>
 
@@ -185,5 +317,6 @@
     <p>PolyBridge is an independent project by Needs of the Many.</p>
   </footer>
   <script src="js/nav.js"></script>
+  <script src="js/topics.js"></script>
 </body>
 </html>
